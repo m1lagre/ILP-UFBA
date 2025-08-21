@@ -1,0 +1,5 @@
+letra = input()
+if 'A' <= letra <= 'K' : print ("Voce fara prova no Laboratorio 140.")
+elif 'L' <= letra <= 'N' : print ("Voce fara prova no Laboratorio 143.")
+elif 'O' <= letra <= 'Z' : print ("Voce fara prova no Laboratorio 144.")
+else: print ('Nome invalido!')
